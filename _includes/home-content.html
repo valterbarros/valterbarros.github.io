@@ -30,21 +30,6 @@
   <hr class="home-rule">
 
   <section class="home-section">
-    <h2 class="text-center">{{ t.section_portfolio }}</h2>
-    <div class="home-timeline">
-      {% for project in t.projects %}
-      <div class="home-card">
-        <strong class="home-card__title"><a href="{{ project.url }}" target="_blank" rel="noopener noreferrer">{{ project.title }}</a></strong>
-        <p class="home-card__meta"><a href="{{ project.url }}" target="_blank" rel="noopener noreferrer">{{ project.url | remove: "https://" }}</a></p>
-        {{ project.body | markdownify }}
-        <p><a href="{{ project.url }}" target="_blank" rel="noopener noreferrer">{{ t.portfolio_visit }} &rarr;</a></p>
-      </div>
-      {% endfor %}
-    </div>
-  </section>
-  <hr class="home-rule">
-
-  <section class="home-section">
     <h2 class="text-center">{{ t.section_work }}</h2>
     <div class="home-timeline">
       {% for job in t.jobs %}
@@ -52,6 +37,27 @@
         <strong class="home-card__title">{{ job.title }}</strong>
         <p class="home-card__meta">{{ job.subtitle }}</p>
         {{ job.body | markdownify }}
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <hr class="home-rule">
+
+  <section class="home-section">
+    <h2 class="text-center">{{ t.section_portfolio }}</h2>
+    <div class="home-timeline">
+      {% for project in t.projects %}
+      <div class="home-card">
+        <strong class="home-card__title"><a href="{{ project.url }}" target="_blank" rel="noopener noreferrer">{{ project.title }}</a></strong>
+        <p class="home-card__meta"><a href="{{ project.url }}" target="_blank" rel="noopener noreferrer">{{ project.url | remove: "https://" }}</a></p>
+        {% if project.image %}
+        <a class="home-card__image-link" href="{{ project.url }}" target="_blank" rel="noopener noreferrer">
+          <img class="home-card__image" src="{{ project.image | relative_url }}" alt="{{ t.portfolio_image_alt }} {{ project.title }}" width="390" height="750" loading="lazy">
+        </a>
+        {% endif %}
+        {{ project.body | markdownify }}
+        <p><a href="{{ project.url }}" target="_blank" rel="noopener noreferrer">{{ t.portfolio_visit }} &rarr;</a></p>
       </div>
       {% endfor %}
     </div>

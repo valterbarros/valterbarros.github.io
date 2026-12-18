@@ -8,10 +8,12 @@ en:
   intro_before: "Graduated from system analysis, improving every day in programming."
   intro_mid: "I work as a frontend developer. You can read my tech articles em: "
   section_portfolio: Portfolio
+  portfolio_image_alt: "Screenshot of"
   portfolio_visit: Visit site
   projects:
     - title: Groceries
       url: https://groceries.valterbarros.com
+      image: /assets/images/groceries.png
       body: Grocery list app — write down what's missing, check items off at the store and keep track of what you already have at home.
   section_work: Work History
   section_education: Education
@@ -50,10 +52,12 @@ pt:
   intro_before: "Formado em análise de sistemas, evoluindo todos os dias em programação."
   intro_mid: "Trabalho como desenvolvedor frontend. Veja meus artigos em: "
   section_portfolio: Portfólio
+  portfolio_image_alt: "Captura de tela do"
   portfolio_visit: Acessar site
   projects:
     - title: Groceries
       url: https://groceries.valterbarros.com
+      image: /assets/images/groceries.png
       body: App de lista de compras — anote o que falta, marque no mercado e saiba o que já tem em casa.
   section_work: Experiência
   section_education: Formação
