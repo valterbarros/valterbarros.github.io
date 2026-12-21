@@ -1,6 +1,8 @@
 ---
 layout: post
 title: O perigo invisível dos projetos legados
+description: "Projetos legados, bibliotecas desatualizadas e a zona de conforto: os riscos escondidos para a empresa, para o dev e para o usuário."
+image: "/articles/imgs/2026-10-2920:26:24.43840083-03:00ti.jpg"
 ---
 
 ![imagem]({{"articles/imgs/2026-10-2920:26:24.43840083-03:00ti.jpg" | relative_url }})

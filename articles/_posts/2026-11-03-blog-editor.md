@@ -1,6 +1,8 @@
 ---
 layout: post
 title: Go na prática; automatizando o fluxo de posts do meu blog Jekyll
+description: "Estudando Go na prática: construí uma CLI com editor e preview em tempo real via WebSocket para criar e gerenciar os posts do meu blog Jekyll."
+image: "/articles/imgs/2026-11-0311:55:49.3111304-03:00image.png"
 ---
 
 ![imagem]({{"articles/imgs/2026-11-0311:55:49.3111304-03:00image.png" | relative_url }})

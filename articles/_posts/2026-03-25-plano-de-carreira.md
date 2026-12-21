@@ -1,6 +1,8 @@
 ---
 layout: post
 title: Plano de Carreira; Por que a falta de perspectiva cria times estagnados?
+description: "Como a falta de plano de carreira e de metas claras desmotiva desenvolvedores, alimenta a síndrome do impostor e deixa times de tecnologia estagnados."
+image: "/articles/imgs/2026-10-2920:21:52.981665924-03:002026-10-2920_10_37.246597667-03_00image.png"
 ---
 
 ![imagem]({{"articles/imgs/2026-10-2920:21:52.981665924-03:002026-10-2920_10_37.246597667-03_00image.png" | relative_url }})

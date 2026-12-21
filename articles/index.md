@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Meu Blog
+title: Artigos
+description: "Artigos de Valter Barros sobre desenvolvimento web, frontend, Go, carreira em tecnologia e o impacto da IA na vida dos programadores."
 lang: pt-BR
 ---
 
@@ -11,8 +12,8 @@ Aqui está a lista de posts:
 <ul>
   {% for post in site.posts %}
     <li>
-      <span>{{ post.date | date: "%d/%m/%Y" }}</span> — 
-      <a href="{{ post.url }}">{{ post.title }}</a>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d/%m/%Y" }}</time> — 
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
     </li>
   {% endfor %}
 </ul>

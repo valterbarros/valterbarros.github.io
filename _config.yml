@@ -1,13 +1,36 @@
 title: "Valter Barros"
-description: "Desenvolvedor web — portfólio e artigos"
+tagline: "Desenvolvedor Frontend"
+description: "Portfólio e artigos de Valter Barros, desenvolvedor frontend: Vue.js, JavaScript, Go, carreira e o impacto da IA na programação."
 lang: pt-BR
+locale: pt_BR
+url: "https://valterbarros.github.io"
 baseurl: "" # Mantenha vazio se estiver no seu-usuario.github.io
 permalink: /articles/:title/
 remote_theme: pages-themes/hacker@v0.2.0
-author: "Valter Barros"
+
+# Usado pelo jekyll-seo-tag (meta tags, Open Graph, JSON-LD)
+author:
+  name: "Valter Barros"
+  url: "https://valterbarros.github.io"
+social:
+  name: "Valter Barros"
+  links:
+    - https://github.com/valterbarros
+# Imagem padrão para compartilhamento (Open Graph / Twitter) quando a página não define uma
+image: /assets/images/eu-98794984-bfc.jpeg
+
 plugins:
   - jekyll-remote-theme
   - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      lang: pt-BR
 
 # Isso garante que o Jekyll ignore pastas que não interessam
 exclude:
@@ -16,3 +39,10 @@ exclude:
   - .jekyll-cache
   - Gemfile
   - Gemfile.lock
+  - Dockerfile
+  - README.md
+  - package.json
+  - yarn.lock
+  - blogging
+  - htmls
+  - articles/drafts
