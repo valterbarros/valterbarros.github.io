@@ -6,7 +6,7 @@ en:
   lang_label_pt: PT
   role: Frontend Developer
   intro_before: "Graduated from system analysis, improving every day in programming."
-  intro_mid: "I work as a frontend developer. You can read my tech articles em: "
+  intro_mid: "Graduate in Systems Analyst, with experience in web developer specifically with ruby on rails, GO, javascript, vuejs, html/css. Keep reading blogs and books and learning new things to keep my code skills current. You can read my tech articles in: "
   section_portfolio: Portfolio
   portfolio_image_alt: "Screenshot of"
   portfolio_visit: Visit site
@@ -50,7 +50,7 @@ pt:
   lang_label_pt: PT
   role: Desenvolvedor frontend
   intro_before: "Formado em análise de sistemas, evoluindo todos os dias em programação."
-  intro_mid: "Trabalho como desenvolvedor frontend. Veja meus artigos em: "
+  intro_mid: "Sou graduado em Análise e Desenvolvimento de Sistemas. Acredito que a comunicação dentro de um time seja primordial para o bom funcionamento de uma empresa e prezo bastante por isso, como atuo em uma área que está em constante atualização, busco sempre estar atualizado mas sem me deixar levar por tendências voláteis.. Veja meus artigos em: "
   section_portfolio: Portfólio
   portfolio_image_alt: "Captura de tela do"
   portfolio_visit: Acessar site
@@ -77,11 +77,7 @@ pt:
       body: Angular e Ionic para apps mobile de serviços de limpeza e agendamento.
     - title: Desenvolvedor fullstack
       subtitle: Stant / Maceió, AL / 2017 – 2019
-      body: Ruby on Rails, JavaScript, Vue, CSS e HTML — problemas variados no dia a dia e apoio ao time.
-    # - title: Acadêmico
-    #   subtitle: FAT-AL / Maceió, AL / 2016 – 2017
-    #   body: |
-    #     Foi onde conheci Ruby e depois Rails. Estudei bastante para criar o [ClassGame](https://github.com/classgame/classgame), uma plataforma de cursos.
+      body: Trabalhei com backend usando ruby on rails, sempre tentei ter certa flexibilidade e não me prender a uma linguagem apenas, aqui comecei também a usar o vuejs. Do lado de arquitetura usávamos aqui o padrão hexagonal, e foi a primeira vez que tive contato com esse nível de organização num projeto, cada arquivo tinha sua responsabilidade, e trabalhávamos com services, manager, controller, validators, presenters. Aprendizados: Atuando em back criando apis para consumo tanto frontend em javascript, quanto apis abertas para consumo por aplicativos mobile, também trabalhando com CI/CD para aumentar a velocidade de entrega e a otimização,
   education:
     - title: Análise de sistemas
       subtitle: FAT-AL / Maceió, AL / 2014 – 2017
