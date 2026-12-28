@@ -26,14 +26,27 @@ en:
   footer_credit: made by valter barros
   jobs:
     - title: Frontend Developer
-      subtitle: Clicksign / Remote / 2022 - Setember 2026
-      body: Vue.js development, unit tests, and architecture.
+      subtitle: Clicksign / Remote / 2022 - September 2026
+      body: |
+        I worked as a frontend developer with Vue.js, Nuxt, Vitest, Jest, Cypress and Figma, building rich user interfaces. I took part in feature discovery, technical decisions and project architecture, including the migration from a monolith to micro frontends. I was active in code reviews, sharing best practices with the team, and worked on the component design system.
+
+        I implemented client-side PDF rendering with pdf.js, removing the need for dedicated AWS infrastructure and saving the company a significant amount of money. I led complex deliveries such as positioned signatures and authentication projects.
+
+        As the market adopted AI, the team started documenting decisions with ADRs, PRDs and RFCs and working with spec-driven development: every feature started with a specification, moved on to AI-assisted implementation, and was reviewed by us throughout the process to ensure quality. Following this workflow, I built a complete chatbot for sending documents via AI, including setting up AWS Bedrock.
+
+        **Learnings:** how to organize a project and split a monolith into smaller apps to reduce complexity, such as dependency upgrades. I deepened my knowledge of unit and end-to-end testing.
     - title: Frontend Developer
       subtitle: Tidy / Remote / August 2019 – 2021
-      body: Angular and Ionic to build mobile apps for cleaning services and booking.
+      body: |
+        I worked exclusively on the frontend, using AngularJS and Ionic to build a hybrid B2C mobile product for iOS and Android. Since the company is based in California (USA), my daily communication was in English, which was a great experience.
+
+        **Learnings:** using English every day, my first time with AngularJS and with mobile development. The app had a lot of legacy code, largely written by people who were not frontend specialists and without tests, which made maintenance hard. Little by little I improved that through enhancements and refactoring.
     - title: Fullstack Developer
       subtitle: Stant / Maceió, Alagoas / 2017 – 2019
-      body: Ruby on Rails, JavaScript, Vue, CSS, and HTML — solving different problems daily and supporting the team.
+      body: |
+        I worked on the backend with Ruby on Rails and started using Vue.js on the frontend. I have always aimed for flexibility instead of tying myself to a single language. It was my first contact with hexagonal architecture: each file had a clear responsibility, organized into services, managers, controllers, validators and presenters.
+
+        **Learnings:** I built APIs consumed both by the JavaScript frontend and by mobile apps, and worked with CI/CD to speed up and optimize deliveries.
     # - title: Academic
     #   subtitle: FAT-AL / Maceió, Alagoas / 2016 – 2017
     #   body: |
@@ -71,13 +84,26 @@ pt:
   jobs:
     - title: Desenvolvedor frontend
       subtitle: Clicksign / Remoto / 2022 - Setembro 2026
-      body: Desenvolvimento em Vue.js, testes unitários e arquitetura.
+      body: |
+        Atuei como desenvolvedor frontend com Vue.js, Nuxt, Vitest, Jest, Cypress e Figma, construindo experiências ricas de interface. Participei do discovery de novas funcionalidades, de decisões técnicas e da arquitetura dos projetos, incluindo a migração do monolito para micro frontends. Fui ativo em code reviews, compartilhando boas práticas com o time, e trabalhei com o design system de componentes.
+
+        Implementei a renderização de PDFs no cliente com pdf.js, eliminando a necessidade de infraestrutura dedicada na AWS e gerando uma economia significativa para a empresa. Liderei entregas complexas, como a assinatura posicionada e projetos de autenticação.
+
+        Com a adoção de IA pelo mercado, o time passou a documentar decisões com ADRs, PRDs e RFCs e a trabalhar com spec driven development: toda funcionalidade começava pela especificação, seguia para execução com IA e era revisada por nós durante todo o processo para garantir a qualidade. Seguindo esse fluxo, desenvolvi um chatbot completo para envio de documentos via IA, incluindo a configuração do AWS Bedrock.
+
+        **Aprendizados:** como organizar um projeto e dividir um monolito em apps menores para reduzir complexidades, como a atualização de dependências. Aprofundei bastante meus conhecimentos em testes unitários e end-to-end.
     - title: Desenvolvedor frontend
       subtitle: Tidy / Remoto / agosto 2019 – 2021
-      body: Angular e Ionic para apps mobile de serviços de limpeza e agendamento.
+      body: |
+        Atuei exclusivamente no frontend, utilizando AngularJS e Ionic para desenvolver um produto B2C mobile híbrido para iOS e Android. Como a empresa é sediada na Califórnia (EUA), minha comunicação diária era em inglês, o que foi uma ótima experiência.
+
+        **Aprendizados:** uso do inglês no dia a dia, primeiro contato com AngularJS e com desenvolvimento mobile. O aplicativo tinha muito código legado, feito em boa parte por pessoas não especialistas em frontend e sem testes, o que dificultava a manutenção. Aos poucos fui mudando esse cenário com melhorias e refatorações.
     - title: Desenvolvedor fullstack
       subtitle: Stant / Maceió, AL / 2017 – 2019
-      body: Trabalhei com backend usando ruby on rails, sempre tentei ter certa flexibilidade e não me prender a uma linguagem apenas, aqui comecei também a usar o vuejs. Do lado de arquitetura usávamos aqui o padrão hexagonal, e foi a primeira vez que tive contato com esse nível de organização num projeto, cada arquivo tinha sua responsabilidade, e trabalhávamos com services, manager, controller, validators, presenters. Aprendizados: Atuando em back criando apis para consumo tanto frontend em javascript, quanto apis abertas para consumo por aplicativos mobile, também trabalhando com CI/CD para aumentar a velocidade de entrega e a otimização,
+      body: |
+        Trabalhei no backend com Ruby on Rails e comecei a usar Vue.js no frontend. Sempre busquei flexibilidade em vez de me prender a uma única linguagem. Foi meu primeiro contato com arquitetura hexagonal: cada arquivo tinha uma responsabilidade clara, organizada em services, managers, controllers, validators e presenters.
+
+        **Aprendizados:** criei APIs consumidas tanto pelo frontend em JavaScript quanto por aplicativos mobile, e trabalhei com CI/CD para acelerar e otimizar as entregas.
   education:
     - title: Análise de sistemas
       subtitle: FAT-AL / Maceió, AL / 2014 – 2017

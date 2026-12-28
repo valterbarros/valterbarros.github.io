@@ -49,7 +49,6 @@
     <div class="home-timeline">
       {% for project in t.projects %}
       <div class="home-card">
-        <strong class="home-card__title"><a href="{{ project.url }}" target="_blank" rel="noopener noreferrer">{{ project.title }}</a></strong>
         <p class="home-card__meta"><a href="{{ project.url }}" target="_blank" rel="noopener noreferrer">{{ project.url | remove: "https://" }}</a></p>
         {% if project.image %}
         <a class="home-card__image-link" href="{{ project.url }}" target="_blank" rel="noopener noreferrer">
